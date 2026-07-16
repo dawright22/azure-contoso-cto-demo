@@ -1,0 +1,11 @@
+ControlId,ControlName,ImplementationStatus,Evidence,Owner,Notes
+AC-01,Authentication enforced on web application,Implemented,infra/main.bicep authsettingsV2 block,Platform Team,Requires valid WEBAPP_AAD_CLIENT_ID
+AC-02,Least privilege deployment identity,Partially Implemented,DEPLOYMENT_GUIDE.md scope guidance,Platform Team,Role assignment in tenant must be verified
+SC-01,HTTPS only and minimum TLS,Implemented,infra/main.bicep webApp.properties + siteConfig,Platform Team,TLS 1.2 and HTTPS enforced
+SC-02,Secure management protocols,Implemented,infra/main.bicep ftpsState Disabled,Platform Team,FTPS and FTP disabled
+SC-03,Secrets management via Key Vault,Implemented,infra/main.bicep Key Vault + app setting KEYVAULT_URI,Application Team,App secret references to be implemented by app code
+AU-01,Centralized logging enabled,Implemented,infra/main.bicep diagnosticSettings resources,Platform Team,Validate categories after deployment
+AU-02,Log retention and access controls,Implemented,infra/main.bicep logRetentionDays + workspace PNA settings,Platform Team,Retention set to 90 days baseline
+CM-01,Policy guardrails for workload,Implemented,infra/policy/assignments.bicep,Cloud Governance,Assignments should be reviewed per environment
+CM-02,Resource lock for accidental deletion,Implemented,infra/main.bicep Microsoft.Authorization/locks,Platform Team,CanNotDelete lock applied at RG scope
+RA-01,Risk treatment tracking,Implemented,compliance/irap/risk-treatment-plan.md,Risk Owner,Update with assessor findings

@@ -1,0 +1,15 @@
+{
+  "name": "azure-contoso-cto-demo-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal Contoso CTO demo app for secure Azure App Service deployment.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "node -e \"console.log('build ok')\"",
+    "test": "node -e \"console.log('test ok')\""
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

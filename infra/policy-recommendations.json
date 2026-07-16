@@ -1,0 +1,23 @@
+{
+  "assessmentScope": {
+    "repository": "azure-contoso-cto-demo",
+    "template": "infra/main.bicep",
+    "workflow": ".github/workflows/deploy.yml"
+  },
+  "status": "advisory",
+  "limitations": [
+    "Azure CLI not authenticated; could not inventory existing policy assignments/definitions in subscription"
+  ],
+  "recommendedPolicyAssignments": [
+    {"id":"a4af4a39-4135-47fb-b175-47fbdf85311d","displayName":"App Service apps should only be accessible over HTTPS","scopeRecommendation":"RG"},
+    {"id":"4d24b6d4-5e53-4a4f-a7f4-618fa573ee4b","displayName":"App Service apps should require FTPS only","scopeRecommendation":"RG"},
+    {"id":"f0e6e85b-9b9f-4a4b-b67b-f730d42f1b0b","displayName":"App Service apps should use the latest TLS version","scopeRecommendation":"RG"},
+    {"id":"95bccee9-a7f8-4bec-9ee9-62c3473701fc","displayName":"App Service apps should have authentication enabled","scopeRecommendation":"RG"},
+    {"id":"91a78b24-f231-4a8a-8da9-02c35b2b6510","displayName":"App Service apps should have resource logs enabled","scopeRecommendation":"RG"},
+    {"id":"199d5677-e4d9-4264-9465-efe1839c06bd","displayName":"Application Insights components should block non-Azure Active Directory based ingestion","scopeRecommendation":"RG"},
+    {"id":"6c53d030-cc64-46f0-906d-2bc061cd1334","displayName":"Log Analytics workspaces should block log ingestion and querying from public networks","scopeRecommendation":"RG"},
+    {"id":"871b6d14-10aa-478d-b590-94f262ecfa99","displayName":"Require a tag on resources","scopeRecommendation":"Subscription"},
+    {"id":"ea3f2387-9b95-492a-a190-fcdc54f7b070","displayName":"Inherit a tag from the resource group if missing","scopeRecommendation":"Subscription"},
+    {"id":"e56962a6-4747-49cd-b67b-bf8b01975c4c","displayName":"Allowed locations","scopeRecommendation":"Subscription"}
+  ]
+}
